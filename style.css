@@ -339,3 +339,17 @@ footer h3 {
         grid-column: auto;
     }
 }
+/* Date field visibility fix */
+.booking input[type="date"] {
+    background-color: #ffffff;
+    color: #382b24;
+    color-scheme: light;
+    border: 1px solid #d6c5a6;
+    min-height: 48px;
+    width: 100%;
+}
+
+.booking input[type="date"]::-webkit-calendar-picker-indicator {
+    opacity: 1;
+    cursor: pointer;
+}
