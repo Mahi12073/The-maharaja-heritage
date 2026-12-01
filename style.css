@@ -235,6 +235,10 @@ nav a:hover {
 
 /* Booking */
 
+.booking {
+    background: #fffaf2;
+}
+
 .booking form {
     max-width: 650px;
     margin: 30px auto;
@@ -246,10 +250,49 @@ nav a:hover {
 .booking input,
 .booking select {
     width: 100%;
+    min-height: 48px;
     padding: 14px;
     border: 1px solid #d6c5a6;
     border-radius: 5px;
     font-size: 15px;
+    font-family: Georgia, serif;
+    background-color: #ffffff;
+    color: #382b24;
+}
+
+/* Date Field */
+
+.booking .date-label {
+    grid-column: 1 / -1;
+    text-align: left;
+    color: #641d22;
+    font-weight: bold;
+    margin-bottom: -10px;
+}
+
+.booking input[type="date"] {
+    display: block;
+    width: 100%;
+    min-height: 50px;
+    padding: 12px;
+    background-color: #ffffff !important;
+    color: #382b24 !important;
+    -webkit-text-fill-color: #382b24;
+    color-scheme: light;
+    font-size: 16px;
+    border: 1px solid #d6c5a6;
+    border-radius: 5px;
+    appearance: auto;
+    -webkit-appearance: auto;
+}
+
+.booking input[type="date"]::-webkit-datetime-edit {
+    color: #382b24;
+}
+
+.booking input[type="date"]::-webkit-calendar-picker-indicator {
+    opacity: 1;
+    cursor: pointer;
 }
 
 .booking button {
@@ -335,21 +378,11 @@ footer h3 {
         grid-template-columns: 1fr;
     }
 
+    .booking .date-label {
+        grid-column: 1;
+    }
+
     .booking button {
         grid-column: auto;
     }
-}
-/* Date field visibility fix */
-.booking input[type="date"] {
-    background-color: #ffffff;
-    color: #382b24;
-    color-scheme: light;
-    border: 1px solid #d6c5a6;
-    min-height: 48px;
-    width: 100%;
-}
-
-.booking input[type="date"]::-webkit-calendar-picker-indicator {
-    opacity: 1;
-    cursor: pointer;
 }
